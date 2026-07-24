@@ -7,10 +7,12 @@ A simulated intrusion was executed and investigated end-to-end in an isolated ho
 
 The simulated attack used a **fileless PowerShell technique** to download and run a payload entirely in memory, conduct host/network reconnaissance, establish two independent persistence mechanisms, and exfiltrate data over a raw TCP connection - all within a **96-second window**. The intrusion was investigated retrospectively using Sysmon telemetry ingested into Splunk, with every stage reconstructed from raw log evidence and mapped to specific MITRE ATT&CK techniques.
 
+**📄 [End-to-End SOC Investigation Write-up.pdf (PDF)](./End-to-End SOC Investigation Write-up.pdf)**
+
 ## Key Highlights
 
 - **13 MITRE ATT&CK techniques** identified and evidenced across 4 tactics (Execution, Discovery, Persistence, Exfiltration)
-- **Full attack chain reconstructed** entirely from Sysmon logs — no direct access to the victim machine used during investigation
+- **Full attack chain reconstructed** entirely from Sysmon logs - no direct access to the victim machine used during investigation
 - **Attribution via process correlation** identified a process Sysmon failed to label (`<unknown process>`) by cross-referencing its ProcessId against other events in the timeline
 - **Hybrid detection analysis** honestly frames the investigation as retrospective (given Splunk Free tier's lack of alerting), while identifying which specific indicators would trigger near-immediate detection with proper correlation rules in place
 - **96-second dwell time** measured end-to-end, from initial execution to data exfiltration
@@ -38,9 +40,9 @@ The simulated attack used a **fileless PowerShell technique** to download and ru
 ## Repository Contents
 
 ```
-├── incident-report.pdf              # Full 11-section incident report
-├── Appendix_File_A_stolen_data.txt  # Full exfiltrated data as received by attacker
-└── screenshots/                     # Evidence referenced in the report (Fig. 1–11)
+├── End-to-End SOC Investigation Write-up.pdf              # Full 11-section incident report
+├── Appendix_File_A_stolen_data.txt                        # Full exfiltrated data as received by attacker
+└── screenshots/                                           # Evidence referenced in the report (Fig. 1–11)
 ```
 
 ## Skills Demonstrated
