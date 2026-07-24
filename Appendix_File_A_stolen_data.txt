@@ -1,0 +1,392 @@
+===== SYSTEM RECON =====
+Time: 2026-07-23 17:49:26
+
+=== WHOAMI ===
+windows10\vboxuser
+
+=== WHOAMI /PRIV ===
+
+PRIVILEGES INFORMATION
+----------------------
+
+Privilege Name                Description                          State   
+============================= ==================================== ========
+SeShutdownPrivilege           Shut down the system                 Disabled
+SeChangeNotifyPrivilege       Bypass traverse checking             Enabled 
+SeUndockPrivilege             Remove computer from docking station Disabled
+SeIncreaseWorkingSetPrivilege Increase a process working set       Disabled
+SeTimeZonePrivilege           Change the time zone                 Disabled
+
+
+=== WHOAMI /GROUPS ===
+
+GROUP INFORMATION
+-----------------
+
+Group Name                                                    Type             SID          Attributes                                        
+============================================================= ================ ============ ==================================================
+Everyone                                                      Well-known group S-1-1-0      Mandatory group, Enabled by default, Enabled group
+NT AUTHORITY\Local account and member of Administrators group Well-known group S-1-5-114    Group used for deny only                          
+BUILTIN\Administrators                                        Alias            S-1-5-32-544 Group used for deny only                          
+BUILTIN\Users                                                 Alias            S-1-5-32-545 Mandatory group, Enabled by default, Enabled group
+NT AUTHORITY\INTERACTIVE                                      Well-known group S-1-5-4      Mandatory group, Enabled by default, Enabled group
+CONSOLE LOGON                                                 Well-known group S-1-2-1      Mandatory group, Enabled by default, Enabled group
+NT AUTHORITY\Authenticated Users                              Well-known group S-1-5-11     Mandatory group, Enabled by default, Enabled group
+NT AUTHORITY\This Organization                                Well-known group S-1-5-15     Mandatory group, Enabled by default, Enabled group
+NT AUTHORITY\Local account                                    Well-known group S-1-5-113    Mandatory group, Enabled by default, Enabled group
+LOCAL                                                         Well-known group S-1-2-0      Mandatory group, Enabled by default, Enabled group
+NT AUTHORITY\NTLM Authentication                              Well-known group S-1-5-64-10  Mandatory group, Enabled by default, Enabled group
+Mandatory Label\Medium Mandatory Level                        Label            S-1-16-8192                                                    
+
+
+=== HOSTNAME & DOMAIN ===
+Computer: WINDOWS10
+Domain  : WINDOWS10
+
+=== SYSTEMINFO ===
+
+Host Name:                 WINDOWS10
+OS Name:                   Microsoft Windows 10 Home
+OS Version:                10.0.19045 N/A Build 19045
+OS Manufacturer:           Microsoft Corporation
+OS Configuration:          Standalone Workstation
+OS Build Type:             Multiprocessor Free
+Registered Owner:          Windows User
+Registered Organization:   
+Product ID:                00326-10000-00000-AA112
+Original Install Date:     7/13/2026, 2:11:40 PM
+System Boot Time:          7/23/2026, 4:17:09 PM
+System Manufacturer:       innotek GmbH
+System Model:              VirtualBox
+System Type:               x64-based PC
+Processor(s):              1 Processor(s) Installed.
+                           [01]: AMD64 Family 23 Model 17 Stepping 0 AuthenticAMD ~1996 Mhz
+BIOS Version:              innotek GmbH VirtualBox, 12/1/2006
+Windows Directory:         C:\Windows
+System Directory:          C:\Windows\system32
+Boot Device:               \Device\HarddiskVolume1
+System Locale:             en-us;English (United States)
+Input Locale:              en-us;English (United States)
+Time Zone:                 (UTC+05:30) Chennai, Kolkata, Mumbai, New Delhi
+Total Physical Memory:     10,282 MB
+Available Physical Memory: 6,020 MB
+Virtual Memory: Max Size:  12,586 MB
+Virtual Memory: Available: 7,978 MB
+Virtual Memory: In Use:    4,608 MB
+Page File Location(s):     C:\pagefile.sys
+Domain:                    WORKGROUP
+Logon Server:              \\WINDOWS10
+Hotfix(s):                 7 Hotfix(s) Installed.
+                           [01]: KB5066135
+                           [02]: KB5011048
+                           [03]: KB5015684
+                           [04]: KB5033372
+                           [05]: KB5014032
+                           [06]: KB5032907
+                           [07]: KB5066790
+Network Card(s):           2 NIC(s) Installed.
+                           [01]: Intel(R) PRO/1000 MT Desktop Adapter
+                                 Connection Name: Ethernet
+                                 DHCP Enabled:    Yes
+                                 DHCP Server:     10.0.2.2
+                                 IP address(es)
+                                 [01]: 10.0.2.3
+                                 [02]: fe80::4d6e:567:a80:d4fc
+                           [02]: Intel(R) PRO/1000 MT Desktop Adapter
+                                 Connection Name: Ethernet 2
+                                 DHCP Enabled:    Yes
+                                 DHCP Server:     192.168.56.100
+                                 IP address(es)
+                                 [01]: 192.168.56.101
+                                 [02]: fe80::20f3:20bf:6e7e:cd7a
+Hyper-V Requirements:      A hypervisor has been detected. Features required for Hyper-V will not be displayed.
+
+
+=== NET USER ===
+
+User accounts for \\WINDOWS10
+
+-------------------------------------------------------------------------------
+Administrator            DefaultAccount           Guest                    
+vboxuser                 WDAGUtilityAccount       
+The command completed successfully.
+
+
+
+=== LOCAL ADMINISTRATORS ===
+Alias name     administrators
+Comment        Administrators have complete and unrestricted access to the computer/domain
+
+Members
+
+-------------------------------------------------------------------------------
+Administrator
+vboxuser
+The command completed successfully.
+
+
+
+=== IPCONFIG /ALL ===
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : Windows10
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Intel(R) PRO/1000 MT Desktop Adapter
+   Physical Address. . . . . . . . . : 08-00-27-1B-A0-32
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::4d6e:567:a80:d4fc%7(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 10.0.2.3(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Thursday, July 23, 2026 4:20:31 PM
+   Lease Expires . . . . . . . . . . : Thursday, July 23, 2026 5:55:02 PM
+   Default Gateway . . . . . . . . . : 10.0.2.1
+   DHCP Server . . . . . . . . . . . : 10.0.2.2
+   DHCPv6 IAID . . . . . . . . . . . : 101187623
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-31-E7-09-BA-08-00-27-1B-A0-32
+   DNS Servers . . . . . . . . . . . : 192.168.29.1
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter Ethernet 2:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Intel(R) PRO/1000 MT Desktop Adapter #2
+   Physical Address. . . . . . . . . : 08-00-27-BD-A5-BC
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::20f3:20bf:6e7e:cd7a%3(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.56.101(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Thursday, July 23, 2026 4:20:13 PM
+   Lease Expires . . . . . . . . . . : Thursday, July 23, 2026 5:54:38 PM
+   Default Gateway . . . . . . . . . : 
+   DHCP Server . . . . . . . . . . . : 192.168.56.100
+   DHCPv6 IAID . . . . . . . . . . . : 168296487
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-31-E7-09-BA-08-00-27-1B-A0-32
+   DNS Servers . . . . . . . . . . . : fec0:0:0:ffff::1%1
+                                       fec0:0:0:ffff::2%1
+                                       fec0:0:0:ffff::3%1
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+
+=== NETSTAT -ANO ===
+
+Active Connections
+
+  Proto  Local Address          Foreign Address        State           PID
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       968
+  TCP    0.0.0.0:445            0.0.0.0:0              LISTENING       4
+  TCP    0.0.0.0:5040           0.0.0.0:0              LISTENING       2120
+  TCP    0.0.0.0:7680           0.0.0.0:0              LISTENING       4236
+  TCP    0.0.0.0:49664          0.0.0.0:0              LISTENING       728
+  TCP    0.0.0.0:49665          0.0.0.0:0              LISTENING       560
+  TCP    0.0.0.0:49666          0.0.0.0:0              LISTENING       1172
+  TCP    0.0.0.0:49667          0.0.0.0:0              LISTENING       1524
+  TCP    0.0.0.0:49668          0.0.0.0:0              LISTENING       2988
+  TCP    0.0.0.0:49678          0.0.0.0:0              LISTENING       676
+  TCP    10.0.2.3:139           0.0.0.0:0              LISTENING       4
+  TCP    10.0.2.3:53156         74.162.106.40:443      CLOSE_WAIT      14712
+  TCP    10.0.2.3:53944         4.153.129.168:443      CLOSE_WAIT      14712
+  TCP    10.0.2.3:53945         4.153.129.168:443      CLOSE_WAIT      14712
+  TCP    10.0.2.3:54639         4.213.25.242:443       ESTABLISHED     3448
+  TCP    10.0.2.3:54670         72.154.7.110:443       ESTABLISHED     4236
+  TCP    192.168.56.101:139     0.0.0.0:0              LISTENING       4
+  TCP    192.168.56.101:54666   192.168.56.1:9997      TIME_WAIT       0
+  TCP    192.168.56.101:54667   192.168.56.1:9997      TIME_WAIT       0
+  TCP    192.168.56.101:54668   192.168.56.1:9997      TIME_WAIT       0
+  TCP    192.168.56.101:54669   192.168.56.1:9997      TIME_WAIT       0
+  TCP    192.168.56.101:54671   192.168.56.1:9997      ESTABLISHED     3484
+  TCP    [::]:135               [::]:0                 LISTENING       968
+  TCP    [::]:445               [::]:0                 LISTENING       4
+  TCP    [::]:7680              [::]:0                 LISTENING       4236
+  TCP    [::]:49664             [::]:0                 LISTENING       728
+  TCP    [::]:49665             [::]:0                 LISTENING       560
+  TCP    [::]:49666             [::]:0                 LISTENING       1172
+  TCP    [::]:49667             [::]:0                 LISTENING       1524
+  TCP    [::]:49668             [::]:0                 LISTENING       2988
+  TCP    [::]:49678             [::]:0                 LISTENING       676
+  UDP    0.0.0.0:5050           *:*                                    2120
+  UDP    0.0.0.0:5353           *:*                                    2628
+  UDP    0.0.0.0:5355           *:*                                    2628
+  UDP    10.0.2.3:137           *:*                                    4
+  UDP    10.0.2.3:138           *:*                                    4
+  UDP    10.0.2.3:1900          *:*                                    2892
+  UDP    10.0.2.3:59164         *:*                                    2892
+  UDP    127.0.0.1:1900         *:*                                    2892
+  UDP    127.0.0.1:54656        *:*                                    3612
+  UDP    127.0.0.1:59166        *:*                                    2892
+  UDP    192.168.56.101:137     *:*                                    4
+  UDP    192.168.56.101:138     *:*                                    4
+  UDP    192.168.56.101:1900    *:*                                    2892
+  UDP    192.168.56.101:59165   *:*                                    2892
+  UDP    [::]:5353              *:*                                    2628
+  UDP    [::]:5355              *:*                                    2628
+  UDP    [::1]:1900             *:*                                    2892
+  UDP    [::1]:59163            *:*                                    2892
+  UDP    [fe80::20f3:20bf:6e7e:cd7a%3]:1900  *:*                                    2892
+  UDP    [fe80::20f3:20bf:6e7e:cd7a%3]:59162  *:*                                    2892
+  UDP    [fe80::4d6e:567:a80:d4fc%7]:1900  *:*                                    2892
+  UDP    [fe80::4d6e:567:a80:d4fc%7]:59161  *:*                                    2892
+
+
+=== ARP -A ===
+
+Interface: 192.168.56.101 --- 0x3
+  Internet Address      Physical Address      Type
+  192.168.56.1          0a-00-27-00-00-07     dynamic   
+  192.168.56.100        08-00-27-e1-87-a5     dynamic   
+  192.168.56.255        ff-ff-ff-ff-ff-ff     static    
+  224.0.0.22            01-00-5e-00-00-16     static    
+  224.0.0.251           01-00-5e-00-00-fb     static    
+  224.0.0.252           01-00-5e-00-00-fc     static    
+  239.255.255.250       01-00-5e-7f-ff-fa     static    
+  255.255.255.255       ff-ff-ff-ff-ff-ff     static    
+
+Interface: 10.0.2.3 --- 0x7
+  Internet Address      Physical Address      Type
+  10.0.2.1              52-54-00-12-35-00     dynamic   
+  10.0.2.2              08-00-27-01-f8-aa     dynamic   
+  10.0.2.15             08-00-27-5a-87-bc     dynamic   
+  10.0.2.255            ff-ff-ff-ff-ff-ff     static    
+  224.0.0.22            01-00-5e-00-00-16     static    
+  224.0.0.251           01-00-5e-00-00-fb     static    
+  224.0.0.252           01-00-5e-00-00-fc     static    
+  239.255.255.250       01-00-5e-7f-ff-fa     static    
+  255.255.255.255       ff-ff-ff-ff-ff-ff     static    
+
+
+=== TASKLIST (FULL PROCESS LIST) ===
+
+Image Name                     PID Session Name        Session#    Mem Usage Status          User Name                                              CPU Time Window Title                                                            
+========================= ======== ================ =========== ============ =============== ================================================== ============ ========================================================================
+System Idle Process              0 Services                   0          8 K Unknown         NT AUTHORITY\SYSTEM                                     1:20:05 N/A                                                                     
+System                           4 Services                   0        156 K Unknown         N/A                                                     0:41:56 N/A                                                                     
+Registry                       108 Services                   0     69,928 K Unknown         N/A                                                     0:00:59 N/A                                                                     
+smss.exe                       396 Services                   0      1,184 K Unknown         N/A                                                     0:00:03 N/A                                                                     
+csrss.exe                      488 Services                   0      5,520 K Unknown         N/A                                                     0:00:18 N/A                                                                     
+wininit.exe                    560 Services                   0      7,260 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+csrss.exe                      576 Console                    1      5,436 K Running         N/A                                                     0:00:31 N/A                                                                     
+winlogon.exe                   668 Console                    1     12,148 K Unknown         N/A                                                     0:00:01 N/A                                                                     
+services.exe                   676 Services                   0     10,240 K Unknown         N/A                                                     0:00:43 N/A                                                                     
+lsass.exe                      728 Services                   0     20,720 K Unknown         N/A                                                     0:02:48 N/A                                                                     
+svchost.exe                    844 Services                   0     33,236 K Unknown         N/A                                                     0:01:03 N/A                                                                     
+fontdrvhost.exe                864 Console                    1      4,012 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+fontdrvhost.exe                876 Services                   0      3,348 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                    968 Services                   0     14,960 K Unknown         N/A                                                     0:01:40 N/A                                                                     
+svchost.exe                     68 Services                   0      8,544 K Unknown         N/A                                                     0:00:12 N/A                                                                     
+dwm.exe                        572 Console                    1     86,780 K Running         N/A                                                     0:01:37 DWM Notification Window                                                 
+svchost.exe                   1060 Services                   0     10,368 K Unknown         N/A                                                     0:00:02 N/A                                                                     
+svchost.exe                   1156 Services                   0     12,292 K Unknown         N/A                                                     0:00:01 N/A                                                                     
+svchost.exe                   1164 Services                   0      5,616 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   1172 Services                   0     21,356 K Unknown         N/A                                                     0:00:26 N/A                                                                     
+svchost.exe                   1188 Services                   0      6,312 K Unknown         N/A                                                     0:00:01 N/A                                                                     
+svchost.exe                   1348 Services                   0      9,132 K Unknown         N/A                                                     0:00:02 N/A                                                                     
+svchost.exe                   1412 Services                   0      7,964 K Unknown         N/A                                                     0:00:07 N/A                                                                     
+VBoxService.exe               1516 Services                   0      7,540 K Unknown         N/A                                                     0:00:10 N/A                                                                     
+svchost.exe                   1524 Services                   0     15,836 K Unknown         N/A                                                     0:00:13 N/A                                                                     
+svchost.exe                   1532 Services                   0      7,416 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   1616 Services                   0     11,796 K Unknown         N/A                                                     0:00:06 N/A                                                                     
+svchost.exe                   1688 Services                   0     14,124 K Unknown         N/A                                                     0:00:04 N/A                                                                     
+svchost.exe                   1704 Services                   0    138,416 K Unknown         N/A                                                     0:23:35 N/A                                                                     
+svchost.exe                   1712 Services                   0      7,976 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   1724 Services                   0      6,064 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+TrustedInstaller.exe          1752 Services                   0      8,144 K Unknown         N/A                                                     0:00:07 N/A                                                                     
+Memory Compression            1960 Services                   0     38,752 K Unknown         N/A                                                     0:00:17 N/A                                                                     
+svchost.exe                   1992 Services                   0      8,180 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   2036 Services                   0     10,268 K Unknown         N/A                                                     0:00:20 N/A                                                                     
+svchost.exe                   1196 Services                   0      8,196 K Unknown         N/A                                                     0:00:01 N/A                                                                     
+svchost.exe                   2056 Services                   0      9,024 K Unknown         N/A                                                     0:00:04 N/A                                                                     
+svchost.exe                   2288 Services                   0     19,080 K Unknown         N/A                                                     0:00:09 N/A                                                                     
+svchost.exe                   2440 Services                   0     14,052 K Unknown         N/A                                                     0:00:15 N/A                                                                     
+svchost.exe                   2560 Services                   0      7,852 K Unknown         N/A                                                     0:00:27 N/A                                                                     
+svchost.exe                   2628 Services                   0      8,624 K Unknown         N/A                                                     0:00:18 N/A                                                                     
+svchost.exe                   2656 Services                   0      6,784 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   2668 Services                   0     10,180 K Unknown         N/A                                                     0:00:03 N/A                                                                     
+svchost.exe                   2792 Services                   0     12,800 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   2892 Services                   0      7,860 K Unknown         N/A                                                     0:00:01 N/A                                                                     
+svchost.exe                   2916 Services                   0     24,176 K Unknown         N/A                                                     0:02:05 N/A                                                                     
+spoolsv.exe                   2988 Services                   0     20,712 K Unknown         N/A                                                     0:00:04 N/A                                                                     
+svchost.exe                   1844 Services                   0     18,944 K Unknown         N/A                                                     0:00:16 N/A                                                                     
+svchost.exe                   3024 Services                   0      8,368 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   3292 Services                   0     46,924 K Unknown         N/A                                                     0:01:01 N/A                                                                     
+svchost.exe                   3300 Services                   0     33,548 K Unknown         N/A                                                     0:00:55 N/A                                                                     
+svchost.exe                   3308 Services                   0     17,484 K Unknown         N/A                                                     0:03:16 N/A                                                                     
+svchost.exe                   3324 Services                   0     20,992 K Unknown         N/A                                                     0:03:27 N/A                                                                     
+MpDefenderCoreService.exe     3368 Services                   0     20,732 K Unknown         N/A                                                     0:00:05 N/A                                                                     
+Sysmon64.exe                  3432 Services                   0     23,360 K Unknown         N/A                                                     0:06:16 N/A                                                                     
+svchost.exe                   3440 Services                   0      5,840 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   3448 Services                   0     20,908 K Unknown         N/A                                                     0:00:03 N/A                                                                     
+MsMpEng.exe                   3468 Services                   0     67,020 K Unknown         N/A                                                     0:03:41 N/A                                                                     
+splunkd.exe                   3484 Services                   0     94,408 K Unknown         N/A                                                     0:01:58 N/A                                                                     
+svchost.exe                   3548 Services                   0      9,468 K Unknown         N/A                                                     0:00:15 N/A                                                                     
+svchost.exe                   3612 Services                   0     10,924 K Unknown         N/A                                                     0:00:01 N/A                                                                     
+svchost.exe                   3640 Services                   0      5,748 K Unknown         N/A                                                     0:00:04 N/A                                                                     
+dllhost.exe                   4324 Services                   0     11,372 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+conhost.exe                   4540 Services                   0     13,192 K Unknown         N/A                                                     0:00:04 N/A                                                                     
+unsecapp.exe                  5056 Services                   0      6,956 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+SearchIndexer.exe             3316 Services                   0     43,008 K Unknown         N/A                                                     0:01:11 N/A                                                                     
+svchost.exe                   1736 Services                   0     20,484 K Unknown         N/A                                                     0:00:02 N/A                                                                     
+svchost.exe                   2808 Services                   0    127,304 K Unknown         N/A                                                     0:21:43 N/A                                                                     
+svchost.exe                   2148 Services                   0     19,604 K Unknown         N/A                                                     0:00:10 N/A                                                                     
+MoUsoCoreWorker.exe           3040 Services                   0     56,888 K Unknown         N/A                                                     0:00:50 N/A                                                                     
+splunk-winevtlog.exe          4164 Services                   0     16,852 K Unknown         N/A                                                     0:00:53 N/A                                                                     
+svchost.exe                   2120 Services                   0     18,596 K Unknown         N/A                                                     0:00:01 N/A                                                                     
+svchost.exe                   4236 Services                   0     27,120 K Unknown         N/A                                                     0:06:33 N/A                                                                     
+svchost.exe                   2676 Services                   0     12,088 K Unknown         N/A                                                     0:02:46 N/A                                                                     
+SgrmBroker.exe                1256 Services                   0      7,036 K Unknown         N/A                                                     0:00:02 N/A                                                                     
+svchost.exe                   3732 Services                   0     11,128 K Unknown         N/A                                                     0:00:01 N/A                                                                     
+svchost.exe                   4748 Services                   0     28,940 K Unknown         N/A                                                     0:00:49 N/A                                                                     
+svchost.exe                   5364 Services                   0     16,224 K Unknown         N/A                                                     0:00:22 N/A                                                                     
+svchost.exe                   5892 Services                   0      8,692 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+sihost.exe                    4256 Console                    1     28,332 K Running         WINDOWS10\vboxuser                                      0:00:39 N/A                                                                     
+svchost.exe                   5312 Console                    1     18,084 K Unknown         WINDOWS10\vboxuser                                      0:00:02 N/A                                                                     
+svchost.exe                   3668 Console                    1     36,576 K Running         WINDOWS10\vboxuser                                      0:00:09 Windows Push Notifications Platform                                     
+taskhostw.exe                 6240 Console                    1     16,740 K Running         WINDOWS10\vboxuser                                      0:00:05 Task Host Window                                                        
+MicrosoftEdgeUpdate.exe       6272 Services                   0      4,384 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   6452 Services                   0      8,352 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+ctfmon.exe                    6628 Console                    1     21,232 K Running         WINDOWS10\vboxuser                                      0:00:07 N/A                                                                     
+explorer.exe                  6844 Console                    1    225,880 K Running         WINDOWS10\vboxuser                                      0:04:14 N/A                                                                     
+svchost.exe                   6604 Console                    1     21,368 K Running         WINDOWS10\vboxuser                                      0:00:12 N/A                                                                     
+svchost.exe                   1396 Services                   0      8,776 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+StartMenuExperienceHost.e     7088 Console                    1     69,500 K Running         WINDOWS10\vboxuser                                      0:00:24 Start                                                                   
+RuntimeBroker.exe             3064 Console                    1     28,364 K Unknown         WINDOWS10\vboxuser                                      0:00:46 N/A                                                                     
+RuntimeBroker.exe             4940 Console                    1     35,872 K Running         WINDOWS10\vboxuser                                      0:00:23 N/A                                                                     
+VBoxTray.exe                  7540 Console                    1     10,920 K Running         WINDOWS10\vboxuser                                      0:00:02 VBoxSharedClipboardClass                                                
+wuauclt.exe                   7508 Services                   0     32,860 K Unknown         N/A                                                     0:00:27 N/A                                                                     
+TextInputHost.exe             4600 Console                    1     64,364 K Running         WINDOWS10\vboxuser                                      0:00:03 Microsoft Text Input Application                                        
+ApplicationFrameHost.exe      7948 Console                    1     25,816 K Unknown         WINDOWS10\vboxuser                                      0:00:05 N/A                                                                     
+dllhost.exe                   6440 Console                    1     14,544 K Running         WINDOWS10\vboxuser                                      0:00:02 OleMainThreadWndName                                                    
+svchost.exe                   4844 Services                   0     11,204 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   7148 Console                    1     20,856 K Unknown         WINDOWS10\vboxuser                                      0:00:03 N/A                                                                     
+TiWorker.exe                  5808 Services                   0    426,416 K Unknown         N/A                                                     0:45:35 N/A                                                                     
+SecurityHealthService.exe     8972 Services                   0     19,012 K Unknown         N/A                                                     0:00:07 N/A                                                                     
+svchost.exe                   9100 Services                   0     11,900 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   1680 Services                   0     10,300 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+ShellExperienceHost.exe       5072 Console                    1     75,484 K Running         WINDOWS10\vboxuser                                      0:00:04 New notification                                                        
+RuntimeBroker.exe             5000 Console                    1     17,432 K Running         WINDOWS10\vboxuser                                      0:00:00 OLEChannelWnd                                                           
+powershell.exe                8188 Console                    1     69,604 K Running         WINDOWS10\vboxuser                                      0:00:27 Administrator: Windows PowerShell                                       
+conhost.exe                   6136 Console                    1     20,692 K Running         WINDOWS10\vboxuser                                      0:00:06 N/A                                                                     
+svchost.exe                   6496 Services                   0     12,864 K Unknown         N/A                                                     0:00:01 N/A                                                                     
+powershell.exe                2976 Console                    1    127,384 K Running         WINDOWS10\vboxuser                                      0:00:42 Windows PowerShell                                                      
+conhost.exe                   9220 Console                    1     18,720 K Running         WINDOWS10\vboxuser                                      0:00:05 N/A                                                                     
+notepad.exe                   5728 Console                    1     19,100 K Running         WINDOWS10\vboxuser                                      0:00:01 inputs.conf - Notepad                                                   
+SearchApp.exe                14712 Console                    1    200,828 K Running         WINDOWS10\vboxuser                                      0:00:27 Search                                                                  
+RuntimeBroker.exe            14340 Console                    1     16,456 K Unknown         WINDOWS10\vboxuser                                      0:00:05 N/A                                                                     
+svchost.exe                  15340 Services                   0     42,320 K Unknown         N/A                                                     0:00:03 N/A                                                                     
+SearchProtocolHost.exe       12148 Console                    1      8,496 K Unknown         WINDOWS10\vboxuser                                      0:00:00 N/A                                                                     
+svchost.exe                  13972 Services                   0      7,944 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                   1460 Services                   0      7,572 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+SearchFilterHost.exe          7572 Services                   0      7,584 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+svchost.exe                  14348 Services                   0      6,136 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+powershell.exe               12876 Console                    1     65,916 K Running         WINDOWS10\vboxuser                                      0:00:19 OleMainThreadWndName                                                    
+WmiPrvSE.exe                  4692 Services                   0     15,308 K Unknown         N/A                                                     0:00:03 N/A                                                                     
+WmiPrvSE.exe                 14548 Services                   0      9,024 K Unknown         N/A                                                     0:00:00 N/A                                                                     
+tasklist.exe                 11952 Console                    1      9,684 K Unknown         WINDOWS10\vboxuser                                      0:00:00 N/A                                                                     
