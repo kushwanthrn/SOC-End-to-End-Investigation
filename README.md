@@ -7,7 +7,7 @@ A simulated intrusion was executed and investigated end-to-end in an isolated ho
 
 The simulated attack used a **fileless PowerShell technique** to download and run a payload entirely in memory, conduct host/network reconnaissance, establish two independent persistence mechanisms, and exfiltrate data over a raw TCP connection - all within a **96-second window**. The intrusion was investigated retrospectively using Sysmon telemetry ingested into Splunk, with every stage reconstructed from raw log evidence and mapped to specific MITRE ATT&CK techniques.
 
-**📄 [End-to-End SOC Investigation Write-up.pdf (PDF)](./End-to-End SOC Investigation Write-up.pdf)**
+📄 **[Full Incident Report (PDF)](./End-to-End%20SOC%20Investigation%20Write-up.pdf)**
 
 ## Key Highlights
 
