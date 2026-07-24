@@ -30,7 +30,7 @@ The simulated attack used a **fileless PowerShell technique** to download and ru
 
 | Stage | MITRE ATT&CK | Description |
 |---|---|---|
-| 1. Download & Execution | T1059.001, T1105, T1620 | In-memory PowerShell download cradle — no disk artifact |
+| 1. Download & Execution | T1059.001, T1105, T1620 | In-memory PowerShell download cradle - no disk artifact |
 | 2. Reconnaissance | T1033, T1069, T1082, T1087.001, T1016, T1016.001, T1049, T1057 | 10 discovery commands, full host/network profile in under 7 seconds |
 | 3. Persistence | T1547.001, T1053.005 | Redundant registry Run key + scheduled task, disguised as Windows Update |
 | 4. Exfiltration | T1048.003 | Recon data sent as plaintext over raw TCP to attacker listener |
