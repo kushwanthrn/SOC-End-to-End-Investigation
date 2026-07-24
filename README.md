@@ -42,6 +42,7 @@ The simulated attack used a **fileless PowerShell technique** to download and ru
 ```
 ├── End-to-End SOC Investigation Write-up.pdf              # Full 11-section incident report
 ├── Appendix_File_A_stolen_data.txt                        # Full exfiltrated data as received by attacker
+├── Appendix_File_B_raw_sysmon_logs.txt                    # Full raw Sysmon events for all 5 stages
 └── screenshots/                                           # Evidence referenced in the report (Fig. 1–11)
 ```
 
