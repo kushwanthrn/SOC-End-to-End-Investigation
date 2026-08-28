@@ -52,4 +52,4 @@ Log analysis (Splunk SPL) · Sysmon telemetry interpretation · MITRE ATT&CK map
 
 ---
 
-*Part of a 3-project SOC analyst portfolio. See also: SIEM Detection Engineering with Rule Tuning, Network Threat Detection (Wireshark).*
+*Part of a SOC analyst portfolio. See also: [SIEM Detection Engineering with Rule Tuning](https://github.com/kushwanthrn/SIEM-Detection-Engineering-Rule-Tuning) · [Network Threat Detection (Wireshark)](https://github.com/kushwanthrn/Network-Threat-Detection-Wireshark)*
